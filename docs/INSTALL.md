@@ -16,6 +16,7 @@ Copy [kurum.ornek.json](../kurum.ornek.json) as `kurum.json`, edit it and save i
 | `DestekEposta` | Support email | Support screen, and as the recipient of the email draft |
 | `DestekTelefon` | Support phone | Support screen |
 | `DestekDahili` | Extension | Support screen |
+| `Gelistirici` | Developer name | "Geliştirici" (Developer) row under Settings › About |
 
 All fields are optional. Empty ones are not shown. If `DestekEposta` is empty, the draft opens without a recipient.
 
@@ -132,7 +133,12 @@ if (-not (Test-Path $target) -or (Get-Item $target).LastWriteTime -lt (Get-Item 
 
 ## 6. Updating and uninstalling
 
-**Update:** close ToolBridge and run the new installer. The new version is verified first, then the old program files are removed completely. Settings, printers and `kurum.json` are kept. A new `kurum.json` placed next to the installer replaces the old one.
+**Automatic update (1.9.2 and later):** after ToolBridge opens, it checks the GitHub release page in the background once a day; if it cannot reach the page, it retries hourly. If there is a new version, an update button (**Güncelle**) appears above the version number at the bottom left. The package is not downloaded until the user clicks it, and it is not installed without confirmation. Packages with an invalid signature are rejected. Without internet the app works as usual.
+
+- The computer needs HTTPS (TCP 443) access to `github.com` and `*.githubusercontent.com`. If these are blocked, the button does not appear; update manually as described below.
+- No user, computer or document information is sent to GitHub. As with any web request, GitHub sees the company's public IP address.
+
+**Manual update:** close ToolBridge and run the new installer. The new version is verified first, then the old program files are removed completely. Settings, printers and `kurum.json` are kept. A new `kurum.json` placed next to the installer replaces the old one.
 
 **Uninstall:** close ToolBridge first. Then use Windows Settings › Apps › ToolBridge 1.9, or silently:
 

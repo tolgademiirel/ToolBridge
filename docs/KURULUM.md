@@ -16,6 +16,7 @@ BT ekipleri için. Örneklerdeki ad, adres ve IP'ler uydurmadır; kendi değerle
 | `DestekEposta` | Destek ekranı; hazırlanan e-posta taslağının alıcısı |
 | `DestekTelefon` | Destek ekranı |
 | `DestekDahili` | Destek ekranında "Dahili …" |
+| `Gelistirici` | Ayarlar › Hakkında bölümünde "Geliştirici" satırı |
 
 Bütün alanlar isteğe bağlıdır. Boş bırakılan satır ekranda görünmez. `DestekEposta` boşsa taslak alıcısız açılır.
 
@@ -132,7 +133,12 @@ if (-not (Test-Path $hedef) -or (Get-Item $hedef).LastWriteTime -lt (Get-Item $p
 
 ## 6. Güncelleme ve kaldırma
 
-**Güncelleme:** ToolBridge'i kapatıp yeni kurulum dosyasını çalıştırın. Yeni sürüm önce doğrulanır, sonra eski program dosyaları bütünüyle kaldırılır. Ayarlar, yazıcılar ve `kurum.json` korunur. Yanına yeni bir `kurum.json` koyarsanız eskisinin yerine geçer.
+**Otomatik güncelleme (1.9.2 ve sonrası):** ToolBridge açıldıktan sonra arka planda, günde bir kez GitHub'daki sürüm sayfasına bakar; ulaşamazsa saatte bir yeniden dener. Yeni sürüm varsa sol alttaki sürüm numarasının üstünde **Güncelle** düğmesi çıkar. Kullanıcı düğmeye basmadan paket inmez, onay vermeden kurulmaz. İmzası tutmayan paket kurulmaz. İnternet yoksa uygulama normal çalışır.
+
+- Bilgisayarın `github.com` ve `*.githubusercontent.com` adreslerine HTTPS (TCP 443) ile erişebilmesi gerekir. Bu adresler kapalıysa düğme çıkmaz; aşağıdaki gibi elle güncelleyin.
+- GitHub'a kullanıcı, bilgisayar veya belge bilgisi gönderilmez. Her web isteğinde olduğu gibi şirketin internet adresi GitHub tarafından görülür.
+
+**Elle güncelleme:** ToolBridge'i kapatıp yeni kurulum dosyasını çalıştırın. Yeni sürüm önce doğrulanır, sonra eski program dosyaları bütünüyle kaldırılır. Ayarlar, yazıcılar ve `kurum.json` korunur. Yanına yeni bir `kurum.json` koyarsanız eskisinin yerine geçer.
 
 **Kaldırma:** Önce ToolBridge'i kapatın. Windows Ayarları › Uygulamalar › ToolBridge 1.9 veya sessizce:
 

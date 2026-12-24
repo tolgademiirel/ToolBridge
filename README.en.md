@@ -8,7 +8,7 @@ A desktop app for Windows. It **prints, converts, merges and sends** Word, Excel
 
 **[Product page](https://tolgademiirel.github.io/ToolBridge/en/)** · **[Request a demo](#request-a-demo)** · **[Installation guide](docs/INSTALL.md)**
 
-> This repository is a product showcase. It does not contain the source code or the installer.
+> This repository is a product showcase. It does not contain the source code or the first installer. The `.paket` files under Releases are encrypted and only serve the update button (**Güncelle**) of an installed ToolBridge.
 
 > The app's interface is currently in **Turkish**, as shown in the screenshots.
 

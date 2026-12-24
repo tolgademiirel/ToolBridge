@@ -8,7 +8,7 @@ Windows için geliştirilmiş masaüstü uygulaması. Word, Excel, PowerPoint, P
 
 **[Tanıtım sayfası](https://tolgademiirel.github.io/ToolBridge/)** · **[Demo ve kurulum talebi](#demo-ve-kurulum-talebi)** · **[Kurulum kılavuzu](docs/KURULUM.md)**
 
-> Bu repo tanıtım amaçlıdır. Kaynak kod ve kurulum paketi burada yer almaz.
+> Bu repo tanıtım amaçlıdır. Kaynak kod ve ilk kurulum paketi burada yer almaz. Releases bölümündeki `.paket` dosyaları şifrelidir; yalnızca kurulu ToolBridge'in **Güncelle** düğmesi içindir.
 
 ## Neden ToolBridge?
 
