@@ -1,0 +1,30 @@
+name: Demo and installation request
+description: Try or install ToolBridge in your company
+title: "[Request] "
+body:
+  - type: markdown
+    attributes:
+      value: "**This form is public.** Do not include phone numbers, email addresses, IP addresses, passwords or internal company information. The app's interface is currently in Turkish."
+  - type: dropdown
+    id: size
+    attributes:
+      label: Approximate number of computers
+      options: ["1-10", "11-50", "51-250", "More than 250"]
+    validations:
+      required: true
+  - type: checkboxes
+    id: features
+    attributes:
+      label: Features you need
+      options:
+        - label: Printing
+        - label: Document and image conversion
+        - label: PDF merging
+        - label: LAN file transfer
+        - label: English user interface
+  - type: textarea
+    id: needs
+    attributes:
+      label: Briefly describe your needs
+    validations:
+      required: true

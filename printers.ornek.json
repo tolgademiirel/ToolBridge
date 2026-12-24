@@ -1,0 +1,4 @@
+[
+  { "Name": "Muhasebe Siyah-Beyaz", "IpAddress": "192.0.2.20", "QueueName": "\\\\yazici-sunucusu\\MUHASEBE-SB", "IsDefault": true },
+  { "Name": "Kat 2 Renkli", "IpAddress": "192.0.2.21", "QueueName": "\\\\yazici-sunucusu\\KAT2-RENKLI", "IsDefault": false }
+]

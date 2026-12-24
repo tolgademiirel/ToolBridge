@@ -1,0 +1,29 @@
+name: Demo ve kurulum talebi
+description: ToolBridge'i şirketinizde denemek veya kurmak için
+title: "[Talep] "
+body:
+  - type: markdown
+    attributes:
+      value: "**Bu form herkese açıktır.** Telefon, e-posta, IP adresi, parola veya şirket içi bilgi yazmayın."
+  - type: dropdown
+    id: boyut
+    attributes:
+      label: Yaklaşık bilgisayar sayısı
+      options: ["1-10", "11-50", "51-250", "250'den fazla"]
+    validations:
+      required: true
+  - type: checkboxes
+    id: ozellik
+    attributes:
+      label: İhtiyaç duyduğunuz özellikler
+      options:
+        - label: Yazdırma
+        - label: Belge ve görsel dönüştürme
+        - label: PDF birleştirme
+        - label: Yerel ağda dosya transferi
+  - type: textarea
+    id: ihtiyac
+    attributes:
+      label: Kısaca ihtiyacınız
+    validations:
+      required: true

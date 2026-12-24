@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 250" font-family="Segoe UI, Arial, sans-serif" role="img" aria-label="Şirkete özel kurulum: dört adım">
+<rect width="1000" height="250" rx="16" fill="#111214"/>
+<g fill="none" stroke="#5b6068" stroke-width="2"><path d="M240 110h20m-7-6 7 6-7 6M490 110h20m-7-6 7 6-7 6M740 110h20m-7-6 7 6-7 6"/></g>
+<g fill="#1e2023"><rect x="20" y="30" width="215" height="190" rx="12"/><rect x="267" y="30" width="218" height="190" rx="12"/><rect x="517" y="30" width="218" height="190" rx="12"/><rect x="767" y="30" width="213" height="190" rx="12"/></g>
+<g font-size="17" font-weight="700" text-anchor="middle" fill="#111214"><circle cx="52" cy="64" r="17" fill="#f59e2b"/><text x="52" y="70">1</text><circle cx="299" cy="64" r="17" fill="#2dd4bf"/><text x="299" y="70">2</text><circle cx="549" cy="64" r="17" fill="#b794f6"/><text x="549" y="70">3</text><circle cx="799" cy="64" r="17" fill="#88d9b1"/><text x="799" y="70">4</text></g>
+<g font-size="19" font-weight="600" fill="#f8fafc"><text x="38" y="114">Bilgileri yaz</text><text x="285" y="114">Yazıcıları tanımla</text><text x="535" y="114">Portları aç</text><text x="785" y="114">Dağıt</text></g>
+<g font-size="15" fill="#c2c7cd"><text x="38" y="144">kurum.json içine</text><text x="38" y="166">kurum adı, e-posta</text><text x="38" y="188">ve telefon</text><text x="285" y="144">printers.json ile</text><text x="285" y="166">hazır liste veya</text><text x="285" y="188">otomatik algılama</text><text x="535" y="144">UDP 47892</text><text x="535" y="166">TCP 47893</text><text x="535" y="188">yalnızca yerel ağ</text><text x="785" y="144">Tek tek, GPO, Intune</text><text x="785" y="166">veya SCCM ile</text><text x="785" y="188">sessiz kurulum: /S</text></g>
+</svg>
