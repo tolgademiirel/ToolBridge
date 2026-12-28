@@ -129,11 +129,12 @@ if (-not (Test-Path $target) -or (Get-Item $target).LastWriteTime -lt (Get-Item 
 - [ ] Printers are listed under Yazdır › Cihazlar [Print › Devices]
 - [ ] A test page prints correctly in portrait and landscape
 - [ ] A Word document converts to PDF
+- [ ] Right-clicking a PDF in File Explorer shows **ToolBridge ile Toplu Yazdır** [Batch print with ToolBridge] (on Windows 11 under **Show more options**)
 - [ ] Two computers see each other under Çevrimiçi kişiler [Online people]
 
 ## 6. Updating and uninstalling
 
-**Automatic update (1.9.2 and later):** after ToolBridge opens, it checks the GitHub release page in the background once a day; if it cannot reach the page, it retries hourly. If there is a new version, an update button (**Güncelle**) appears above the version number at the bottom left. The package is not downloaded until the user clicks it, and it is not installed without confirmation. Packages with an invalid signature are rejected. Without internet the app works as usual.
+**Automatic update (1.9.2 and later):** after ToolBridge opens, it checks the GitHub release page in the background, then again every hour (1.9.7 and earlier check once a day). If there is a new version, an update button (**Güncelle**) appears above the version number at the bottom left. The package is not downloaded until the user clicks it, and it is not installed without confirmation. Packages with an invalid signature are rejected. Without internet the app works as usual.
 
 - The computer needs HTTPS (TCP 443) access to `github.com` and `*.githubusercontent.com`. If these are blocked, the button does not appear; update manually as described below.
 - No user, computer or document information is sent to GitHub. As with any web request, GitHub sees the company's public IP address.

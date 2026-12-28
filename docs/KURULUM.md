@@ -129,11 +129,12 @@ if (-not (Test-Path $hedef) -or (Get-Item $hedef).LastWriteTime -lt (Get-Item $p
 - [ ] Yazdır › Cihazlar listesinde yazıcılar geliyor
 - [ ] Deneme sayfası dikey ve yatay doğru basılıyor
 - [ ] Bir Word belgesi PDF'e dönüşüyor
+- [ ] Dosya Gezgini'nde bir PDF'e sağ tıklayınca **ToolBridge ile Toplu Yazdır** çıkıyor (Windows 11'de **Diğer seçenekleri göster** altında)
 - [ ] İki bilgisayar birbirini "Çevrimiçi kişiler" altında görüyor
 
 ## 6. Güncelleme ve kaldırma
 
-**Otomatik güncelleme (1.9.2 ve sonrası):** ToolBridge açıldıktan sonra arka planda, günde bir kez GitHub'daki sürüm sayfasına bakar; ulaşamazsa saatte bir yeniden dener. Yeni sürüm varsa sol alttaki sürüm numarasının üstünde **Güncelle** düğmesi çıkar. Kullanıcı düğmeye basmadan paket inmez, onay vermeden kurulmaz. İmzası tutmayan paket kurulmaz. İnternet yoksa uygulama normal çalışır.
+**Otomatik güncelleme (1.9.2 ve sonrası):** ToolBridge açıldıktan sonra arka planda, sonra da saatte bir GitHub'daki sürüm sayfasına bakar (1.9.7 ve öncesi günde bir kez bakar). Yeni sürüm varsa sol alttaki sürüm numarasının üstünde **Güncelle** düğmesi çıkar. Kullanıcı düğmeye basmadan paket inmez, onay vermeden kurulmaz. İmzası tutmayan paket kurulmaz. İnternet yoksa uygulama normal çalışır.
 
 - Bilgisayarın `github.com` ve `*.githubusercontent.com` adreslerine HTTPS (TCP 443) ile erişebilmesi gerekir. Bu adresler kapalıysa düğme çıkmaz; aşağıdaki gibi elle güncelleyin.
 - GitHub'a kullanıcı, bilgisayar veya belge bilgisi gönderilmez. Her web isteğinde olduğu gibi şirketin internet adresi GitHub tarafından görülür.
