@@ -134,7 +134,7 @@ if (-not (Test-Path $hedef) -or (Get-Item $hedef).LastWriteTime -lt (Get-Item $p
 
 ## 6. Güncelleme ve kaldırma
 
-**Otomatik güncelleme (1.9.2 ve sonrası):** ToolBridge açıldıktan sonra arka planda, sonra da saatte bir GitHub'daki sürüm sayfasına bakar (1.9.7 ve öncesi günde bir kez bakar). Yeni sürüm varsa sol alttaki sürüm numarasının üstünde **Güncelle** düğmesi çıkar. Kullanıcı düğmeye basmadan paket inmez, onay vermeden kurulmaz. İmzası tutmayan paket kurulmaz. İnternet yoksa uygulama normal çalışır.
+**Otomatik güncelleme (1.9.2 ve sonrası):** ToolBridge her açılıştan birkaç saniye sonra, açık kaldıkça da saatte bir GitHub'daki sürüm sayfasına bakar (1.9.10 ve öncesi daha seyrek bakar). Yeni sürüm varsa sol alttaki sürüm numarasının üstünde **Güncelle** düğmesi çıkar. Kullanıcı düğmeye basmadan paket inmez, onay vermeden kurulmaz. İmzası tutmayan paket kurulmaz. İnternet yoksa uygulama normal çalışır.
 
 - Bilgisayarın `github.com` ve `*.githubusercontent.com` adreslerine HTTPS (TCP 443) ile erişebilmesi gerekir. Bu adresler kapalıysa düğme çıkmaz; aşağıdaki gibi elle güncelleyin.
 - GitHub'a kullanıcı, bilgisayar veya belge bilgisi gönderilmez. Her web isteğinde olduğu gibi şirketin internet adresi GitHub tarafından görülür.
